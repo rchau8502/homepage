@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Work — Rich Chau</title>
+    <meta
+      name="description"
+      content="Every project Rich Chau has shipped publicly: VoidLens, AntTrail, TimeFlowCodec, Spot the Chibi, All-In Bridge, ZotFood, ArtQuest, Re:Story, and smaller tools."
+    />
+    <meta name="theme-color" content="#f5f0e5" />
+    <link rel="canonical" href="https://rchau8502.github.io/HomePage/work.html" />
+    <link rel="icon" type="image/png" href="assets/avatar-256.png" />
+    <link rel="apple-touch-icon" href="assets/avatar-256.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Rich Chau" />
+    <meta property="og:title" content="Work — Rich Chau" />
+    <meta
+      property="og:description"
+      content="Six live products, four tools, and two works in progress, with links to everything that runs."
+    />
+    <meta property="og:url" content="https://rchau8502.github.io/HomePage/work.html" />
+    <meta property="og:image" content="https://rchau8502.github.io/HomePage/assets/og-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Work — Rich Chau" />
+    <meta
+      name="twitter:description"
+      content="Six live products, four tools, and two works in progress, with links to everything that runs."
+    />
+    <meta name="twitter:image" content="https://rchau8502.github.io/HomePage/assets/og-card.jpg" />
+    <link rel="preload" as="image" href="assets/avatar-96.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html" aria-label="Rich Chau, home">
+          <img src="assets/avatar-96.webp" alt="" width="40" height="40" />
+          <span class="brand-text">
+            <span class="brand-name">Rich Chau</span>
+            <span class="brand-role">Creative technologist</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="work.html" aria-current="page">Work</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#resume">Résumé</a>
+          <a href="skill.html">Skills</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <div class="header-cta">
+          <a
+            class="button button--ghost button--small"
+            href="https://github.com/rchau8502"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero wrap" aria-labelledby="work-title">
+        <h1 id="work-title">Projects, shipped and running.</h1>
+        <p>
+          Six live products, four tools built for myself first, and two things still in progress.
+          Every link below goes to something you can open, play, or read. Screenshots are the real
+          interface, captured at 1280×800.
+        </p>
+      </section>
+
+      <div class="wrap">
+        <section class="archive-group" aria-labelledby="live-title">
+          <div class="group-head">
+            <h2 id="live-title">Live products</h2>
+            <p>Public, deployed, and one click away.</p>
+          </div>
+
+          <div class="archive">
+            <article class="archive-item">
+              <figure>
+                <img
+                  src="assets/voidlens.webp"
+                  alt="VoidLens Chinese price-check screen"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div>
+                <h3>
+                  <a href="https://voidlens.vercel.app" target="_blank" rel="noopener">VoidLens</a>
+                </h3>
+                <p class="meta">Next.js 16 · Python 3.12 · Windows OCR · Chinese-first</p>
+                <p>
+                  A Warframe companion that assumes a Chinese client: search 3,893 tradable items by
+                  Chinese or English name, price a relic's six reward rolls against live sell
+                  orders, decode riven stat order, and read the four in-mission reward cards with a
+                  Ctrl+Alt+R overlay. Read-only by design — no clicks, no injections.
+                </p>
+                <div class="links">
+                  <a href="https://voidlens.vercel.app" target="_blank" rel="noopener"
+                    >Live app <span class="arrow" aria-hidden="true">↗</span></a
+                  >
+                  <a href="https://github.com/rchau8502/voidlens" target="_blank" rel="noopener"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="archive-item">
+              <figure>
+                <img
+                  src="assets/anttrail.webp"
+                  alt="AntTrail homepage for UC Irvine students"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div>
+                <h3>
+                  <a href="https://anttrail-six.vercel.app" target="_blank" rel="noopener"
+                    >AntTrail</a
+                  >
+                </h3>
+                <p class="meta">Next.js 16 · TypeScript · Canvas LMS · 278 routes</p>
+                <p>
+                  The UC Irvine campus in one app: a deterministic degree and prerequisite planner,
+                  a zero-server Canvas client with grade projection, 349 STEM retrieval cards, and 42
+                  campus guides in eight languages. No account, no scrape of private data.
+                </p>
+                <div class="links">
+                  <a href="https://anttrail-six.vercel.app" target="_blank" rel="noopener"
+                    >Live app <span class="arrow" aria-hidden="true">↗</span></a
+                  >
+                  <a href="https://github.com/rchau8502/AntTrail" target="_blank" rel="noopener"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="archive-item">
+              <figure>
+                <img
+                  src="assets/timeflow.webp"
+                  alt="TimeFlowCodec benchmark page"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div>
+                <h3>
+                  <a href="https://rchau8502.github.io/TimeFlowCodec/" target="_blank" rel="noopener"
+                    >TimeFlowCodec</a
+                  >
+                </h3>
+                <p class="meta">C99 · WebAssembly · Zenodo DOI 10.5281/zenodo.23377926</p>
+                <p>
+                  A screen-content codec that fits a linear function per pixel over time instead of
+                  transforming spatial blocks: 4:4:4 RGB, zero spatial ringing, and decode above 970
+                  FPS on an Apple M4. The telemetry variant compresses 22.39× where zstd reaches
+                  1.10×. The player runs the codec in WebAssembly; both implementations are archived
+                  on Zenodo.
+                </p>
+                <div class="links">
+                  <a
+                    href="https://doi.org/10.5281/zenodo.23377926"
+                    target="_blank"
+                    rel="noopener"
+                    >Paper <span class="arrow" aria-hidden="true">↗</span></a
+                  >
+                  <a href="https://rchau8502.github.io/TimeFlowCodec/" target="_blank" rel="noopener"
+                    >WASM player</a
+                  >
+                  <a
+                    href="https://github.com/rchau8502/TimeFlowCodec"
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="archive-item">
+              <figure>
+                <img
+                  src="assets/chibi.webp"
+                  alt="Spot the Chibi game screen"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div>
+                <h3>
+                  <a href="https://spotthechibi.vercel.app" target="_blank" rel="noopener"
+                    >Spot the Chibi!</a
+                  >
+                </h3>
+                <p class="meta">JavaScript · Capacitor · PG(2,7)</p>
+                <p>
+                  A spot-it card game built on the finite projective plane PG(2,7): 57 cards, eight
+                  symbols each, and exactly one shared symbol per pair — verified across all 1,596
+                  pairs. Seven themes, six modes, a PWA, an iOS build, and print-ready duplex PDFs
+                  for a physical deck.
+                </p>
+                <div class="links">
+                  <a href="https://spotthechibi.vercel.app" target="_blank" rel="noopener"
+                    >Play <span class="arrow" aria-hidden="true">↗</span></a
+                  >
+                  <a
+                    href="https://github.com/rchau8502/spot-the-chibi"
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="archive-item">
+              <figure>
+                <img
+                  src="assets/bridge.webp"
+                  alt="All-In Bridge character selection screen"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div>
+                <h3>
+                  <a
+                    href="https://rchau8502.github.io/all-in-bridge/"
+                    target="_blank"
+                    rel="noopener"
+                    >All-In Bridge</a
+                  >
+                </h3>
+                <p class="meta">React · Vite · Web Audio · English + 中文</p>
+                <p>
+                  Contract bridge taught as a 35-lesson bootcamp with four animated coaches and
+                  synthesized music. The Chinese version is written, not machine-translated. Runs in
+                  the browser with open-book hands, claimable tricks, and no account.
+                </p>
+                <div class="links">
+                  <a href="https://rchau8502.github.io/all-in-bridge/" target="_blank" rel="noopener"
+                    >Play <span class="arrow" aria-hidden="true">↗</span></a
+                  >
+                  <a
+                    href="https://github.com/rchau8502/all-in-bridge"
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="archive-item">
+              <figure>
+                <img
+                  src="assets/zotfood.webp"
+                  alt="ZotFood landing page with an iPhone screen"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div>
+                <h3>
+                  <a href="https://zotfood.vercel.app" target="_blank" rel="noopener">ZotFood</a>
+                </h3>
+                <p class="meta">iOS · OCR · HealthKit · $2.50 meals</p>
+                <p>
+                  Dorm cooking with macros: scan ingredients, keep a shelf-life-aware pantry, and get
+                  meals that fit a $2.50 budget with no store trips. An iOS app plus a web portal,
+                  built around OCR and HealthKit instead of a chat box.
+                </p>
+                <div class="links">
+                  <a href="https://zotfood.vercel.app" target="_blank" rel="noopener"
+                    >Visit ZotFood <span class="arrow" aria-hidden="true">↗</span></a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="archive-group" aria-labelledby="tools-title">
+          <div class="group-head">
+            <h2 id="tools-title">Experiments &amp; tools</h2>
+            <p>Things I built because the version I wanted did not exist.</p>
+          </div>
+
+          <div class="archive">
+            <article class="archive-item">
+              <figure>
+                <img
+                  src="assets/artquest.webp"
+                  alt="ArtQuest iPad drawing atelier landing page"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div>
+                <h3>
+                  <a href="https://anime-dojo-mu.vercel.app" target="_blank" rel="noopener"
+                    >ArtQuest</a
+                  >
+                </h3>
+                <p class="meta">SwiftUI · PencilKit · AVFoundation</p>
+                <p>
+                  A local-first drawing studio for iPad: layered PencilKit canvas, time-lapse replay,
+                  and atelier-style drills for the Apple Pencil. It began as a data-visualization
+                  project called Anime Dojo and grew into a full drawing tool.
+                </p>
+                <div class="links">
+                  <a href="https://anime-dojo-mu.vercel.app" target="_blank" rel="noopener"
+                    >Live app <span class="arrow" aria-hidden="true">↗</span></a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="archive-item">
+              <figure>
+                <img
+                  src="assets/restory.webp"
+                  alt="Re:Story local-first writing app"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div>
+                <h3>
+                  <a href="https://rchau8502.github.io/Re/" target="_blank" rel="noopener"
+                    >Re:Story</a
+                  >
+                </h3>
+                <p class="meta">JavaScript · local-first · branching narrative</p>
+                <p>
+                  A writing app with a world bible, per-character memory, and branchable timelines.
+                  Everything stays on the device; the goal was to make a long manuscript navigable
+                  without turning it into a chat transcript.
+                </p>
+                <div class="links">
+                  <a href="https://rchau8502.github.io/Re/" target="_blank" rel="noopener"
+                    >Open Re:Story <span class="arrow" aria-hidden="true">↗</span></a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="archive-item">
+              <div class="plate" aria-hidden="true"><span>小助</span></div>
+              <div>
+                <h3>
+                  <a
+                    href="https://github.com/rchau8502/lazy-assistant"
+                    target="_blank"
+                    rel="noopener"
+                    lang="zh-Hans"
+                    >小助 · 懒人包</a
+                  >
+                </h3>
+                <p class="meta">Python · FastAPI · SQLite · DeepSeek / OpenAI / Ollama</p>
+                <p>
+                  A download-and-run AI assistant for people who do not want to deploy anything:
+                  chat, notes, and long-term memory behind one interface, with a local model option.
+                </p>
+                <div class="links">
+                  <a
+                    href="https://github.com/rchau8502/lazy-assistant"
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="archive-item">
+              <div class="plate" aria-hidden="true"><span>CS</span></div>
+              <div>
+                <h3>
+                  <a
+                    href="https://github.com/rchau8502/chatbot-starter"
+                    target="_blank"
+                    rel="noopener"
+                    >Chatbot Starter</a
+                  >
+                </h3>
+                <p class="meta">FastAPI · SSE · SQLite</p>
+                <p>
+                  A production-shaped starting point for chat backends: streaming responses over
+                  server-sent events, context compression, and SQLite-backed sessions — the boring
+                  parts already wired.
+                </p>
+                <div class="links">
+                  <a
+                    href="https://github.com/rchau8502/chatbot-starter"
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="archive-group" aria-labelledby="wip-title">
+          <div class="group-head">
+            <h2 id="wip-title">In progress</h2>
+            <p>Private or unfinished, kept here so the list stays honest.</p>
+          </div>
+
+          <div class="archive">
+            <article class="archive-item">
+              <div class="plate" aria-hidden="true"><span>R.</span></div>
+              <div>
+                <h3>Rupt.</h3>
+                <p class="meta">Brand systems · techpacks · spec sheets</p>
+                <p>
+                  An independent designer clothing brand whose production systems I design: print
+                  specs, patch and labelling standards, and garment techpacks a factory can cut from.
+                  The repo is private because the deliverables are the work.
+                </p>
+              </div>
+            </article>
+
+            <article class="archive-item">
+              <figure>
+                <img
+                  src="assets/home.webp"
+                  alt="The homepage hero of this site"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div>
+                <h3>
+                  <a href="https://github.com/rchau8502/HomePage" target="_blank" rel="noopener"
+                    >This site</a
+                  >
+                </h3>
+                <p class="meta">Hand-written HTML and CSS · no build step</p>
+                <p>
+                  The page you are reading: a single shared stylesheet, no framework, no tracking,
+                  print styles for the résumé, and project screenshots captured from the real
+                  interfaces.
+                </p>
+                <div class="links">
+                  <a
+                    href="https://github.com/rchau8502/HomePage"
+                    target="_blank"
+                    rel="noopener"
+                    >Source</a
+                  >
+                  <a href="skill.html">Skills</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <section class="contact wrap" aria-labelledby="contact-title">
+        <h2 id="contact-title">Want a closer look at any of these?</h2>
+        <p>
+          I can walk through the architecture, the data sources, or the parts that did not work the
+          first time. Email is the fastest way to reach me.
+        </p>
+        <div class="contact-actions">
+          <a class="button" href="mailto:rich.chao288@gmail.com">rich.chao288@gmail.com</a>
+          <a class="quiet-link" href="index.html">Back to the homepage</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <span>Rich Chau · California</span>
+      <span>
+        Plain HTML and CSS.
+        <a href="https://github.com/rchau8502/HomePage" target="_blank" rel="noopener"
+          >Source on GitHub</a
+        >.
+      </span>
+      <a href="#top">Back to top</a>
+    </footer>
+  </body>
+</html>

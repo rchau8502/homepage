@@ -3,39 +3,47 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rich Chau — Creative technologist</title>
     <meta
       name="description"
-      content="Rich Chau's professional portfolio, resume, and CV. Front-end work, automation experiments, and project-based proof in one place."
+      content="Rich Chau is a creative technologist in California building niche tools end to end: VoidLens for Warframe, AntTrail for UC Irvine, and the TimeFlowCodec screen-content codec."
     />
-    <meta name="theme-color" content="#f3efe6" />
+    <meta name="theme-color" content="#f5f0e5" />
     <link rel="canonical" href="https://rchau8502.github.io/HomePage/" />
-    <link rel="icon" type="image/png" href="profile-avatar-256.png" />
+    <link rel="icon" type="image/png" href="assets/avatar-256.png" />
+    <link rel="apple-touch-icon" href="assets/avatar-256.png" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Rich Chau | Portfolio, Resume, and CV" />
+    <meta property="og:site_name" content="Rich Chau" />
+    <meta property="og:title" content="Rich Chau — Niche tools, built end to end" />
     <meta
       property="og:description"
-      content="A professional portfolio that combines selected projects, technical strengths, and a resume-style profile."
+      content="VoidLens, AntTrail, TimeFlowCodec, and other tools built end to end by Rich Chau."
     />
     <meta property="og:url" content="https://rchau8502.github.io/HomePage/" />
     <meta
       property="og:image"
-      content="https://rchau8502.github.io/HomePage/profile-avatar-256.png"
+      content="https://rchau8502.github.io/HomePage/assets/og-card.jpg"
     />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Rich Chau | Portfolio, Resume, and CV" />
+    <meta name="twitter:title" content="Rich Chau — Niche tools, built end to end" />
     <meta
       name="twitter:description"
-      content="A professional portfolio that combines selected projects, technical strengths, and a resume-style profile."
+      content="VoidLens, AntTrail, TimeFlowCodec, and other tools built end to end by Rich Chau."
     />
     <meta
       name="twitter:image"
-      content="https://rchau8502.github.io/HomePage/profile-avatar-256.png"
+      content="https://rchau8502.github.io/HomePage/assets/og-card.jpg"
     />
-    <title>Rich Chau | Portfolio, Resume, and CV</title>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="preload" as="image" href="assets/avatar-96.webp" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Newsreader:opsz,wght@6..72,500;6..72,700&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&amp;display=swap"
       rel="stylesheet"
     />
     <script type="application/ld+json">
@@ -44,474 +52,527 @@
         "@type": "Person",
         "name": "Rich Chau",
         "url": "https://rchau8502.github.io/HomePage/",
-        "image": "https://rchau8502.github.io/HomePage/profile-avatar-256.png",
-        "jobTitle": "Creative Technologist",
-        "description": "Professional portfolio and resume homepage for Rich Chau, featuring front-end work, automation experiments, and data-driven product projects.",
+        "image": "https://rchau8502.github.io/HomePage/assets/avatar-256.png",
+        "jobTitle": "Creative technologist",
+        "description": "Creative technologist building niche tools end to end: VoidLens for Warframe, AntTrail for UC Irvine, and the TimeFlowCodec screen-content codec.",
         "sameAs": [
           "https://github.com/rchau8502",
           "https://www.instagram.com/rchau8502/"
         ],
         "knowsAbout": [
-          "Front-end development",
-          "HTML",
-          "CSS",
+          "TypeScript",
+          "Next.js",
           "Python",
-          "Java",
-          "Automation",
-          "Data visualization",
-          "UI design"
+          "SwiftUI",
+          "WebAssembly",
+          "Computer vision",
+          "Screen-content compression",
+          "Product design"
         ]
       }
     </script>
-    <link rel="stylesheet" href="homepage.css" />
+    <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body id="top">
     <a class="skip-link" href="#main-content">Skip to content</a>
 
     <header class="site-header">
-      <div class="brand-block">
-        <img
-          class="brand-avatar"
-          src="profile-avatar-256.png"
-          alt="Rich Chau profile avatar"
-          width="56"
-          height="56"
-          fetchpriority="high"
-        />
-        <div>
-          <p class="brand-name">Rich Chau</p>
-          <p class="brand-role">Portfolio / Resume / CV</p>
-        </div>
-      </div>
-
-      <nav class="site-nav" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#work">Work</a>
-        <a href="#resume">Resume</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <div class="header-actions">
-        <a class="button" href="https://github.com/rchau8502" target="_blank" rel="noopener">
-          GitHub
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html" aria-label="Rich Chau, home">
+          <img src="assets/avatar-96.webp" alt="" width="40" height="40" />
+          <span class="brand-text">
+            <span class="brand-name">Rich Chau</span>
+            <span class="brand-role">Creative technologist</span>
+          </span>
         </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="work.html">Work</a>
+          <a href="#about">About</a>
+          <a href="#resume">Résumé</a>
+          <a href="skill.html">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-cta">
+          <a
+            class="button button--ghost button--small"
+            href="https://github.com/rchau8502"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+        </div>
       </div>
     </header>
 
     <main id="main-content">
-      <section class="hero" id="top">
-        <div class="hero-copy" data-reveal>
-          <p class="section-label">Professional Academy Portfolio</p>
-          <h1>A professional homepage built to read like a portfolio, resume, and CV.</h1>
-          <p class="hero-lead">
-            I build front-end experiences, automation experiments, and data-driven product work with
-            a focus on clarity, structure, and visual polish. This page is designed as a fast,
-            credible summary for recruiters, collaborators, and academic reviewers.
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">Niche tools, built <em>end to end</em>.</h1>
+          <p class="lead">
+            I'm Rich Chau, a creative technologist in California. I design and ship the interface,
+            the data layer, and the distribution — usually for communities I'm part of: Warframe
+            players, UCI students, and bridge beginners.
           </p>
-
-          <div class="hero-actions">
-            <a class="button" href="#work">View selected work</a>
-            <a class="button button-secondary" href="#resume">Open resume snapshot</a>
+          <div class="actions">
+            <a class="button" href="#work">See selected work</a>
+            <a class="button button--ghost" href="#resume">Read the résumé</a>
           </div>
-
-          <ul class="hero-points">
-            <li>Front-end presentation that favors hierarchy, readability, and motion restraint.</li>
-            <li>Project-based proof across web UI, AI-assisted tools, and data storytelling.</li>
-            <li>Public build trail through GitHub Pages, live demos, and versioned site work.</li>
-          </ul>
+          <p class="hero-note">
+            Currently shipping <strong>VoidLens</strong> and <strong>AntTrail</strong>. More on
+            <a href="https://github.com/rchau8502" target="_blank" rel="noopener">GitHub</a>.
+          </p>
         </div>
 
-        <aside class="hero-sidebar" data-reveal>
-          <div class="profile-panel">
-            <p class="panel-label">Profile</p>
-            <h2>Rich Chau</h2>
-            <p class="profile-title">Creative technologist with a product-minded web practice.</p>
-            <dl class="profile-list">
-              <div>
-                <dt>Location</dt>
-                <dd>California</dd>
-              </div>
-              <div>
-                <dt>Primary tools</dt>
-                <dd>HTML, CSS, Python, Java</dd>
-              </div>
-              <div>
-                <dt>Current direction</dt>
-                <dd>JavaScript, TypeScript, Rust, Kotlin, motion</dd>
-              </div>
-              <div>
-                <dt>Best proof</dt>
-                <dd>Live projects, public repo history, and design system work</dd>
-              </div>
-            </dl>
+        <aside class="profile" aria-label="Profile">
+          <div class="profile-head">
+            <img src="assets/avatar-128.webp" alt="Rich Chau" width="54" height="54" />
+            <div>
+              <p class="profile-name">Rich Chau</p>
+              <p class="profile-role">Product engineering</p>
+            </div>
           </div>
-
-          <div class="signal-panel">
-            <p class="panel-label">Review Guide</p>
-            <p>
-              If you need the short version, read the summary below and scan the selected projects
-              first.
-            </p>
+          <dl>
+            <div>
+              <dt>Based in</dt>
+              <dd>California</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Products where the interface and the data both matter</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>TypeScript, Next.js, Python, Swift, C99</dd>
+            </div>
+            <div>
+              <dt>Proof</dt>
+              <dd>Live apps, repos, one DOI</dd>
+            </div>
+          </dl>
+          <div class="profile-links">
+            <a href="https://github.com/rchau8502" target="_blank" rel="noopener">GitHub</a>
+            <a href="mailto:rich.chao288@gmail.com">Email</a>
           </div>
         </aside>
       </section>
 
-      <section class="summary-strip" aria-label="Quick summary">
-        <article data-reveal>
-          <span>Focus</span>
-          <p>Front-end interfaces, creative tooling, automation, and data presentation.</p>
-        </article>
-        <article data-reveal>
-          <span>Working style</span>
-          <p>Ship-first, design-aware, and strongest when code and presentation are treated together.</p>
-        </article>
-        <article data-reveal>
-          <span>Platform</span>
-          <p>GitHub-backed portfolio with live project links and a resume-style structure.</p>
-        </article>
-      </section>
-
-      <section class="evidence-strip" aria-label="Portfolio evidence">
-        <article data-reveal>
-          <span>2</span>
-          <p>Live projects linked directly from the homepage.</p>
-        </article>
-        <article data-reveal>
-          <span>1</span>
-          <p>Public site repository showing the portfolio as versioned work.</p>
-        </article>
-        <article data-reveal>
-          <span>3</span>
-          <p>Core practice areas: interface design, automation, and data storytelling.</p>
-        </article>
-      </section>
-
-      <section class="content-section" id="about">
-        <div class="section-heading" data-reveal>
-          <p class="section-label">About</p>
-          <h2>Professional summary</h2>
+      <section class="section wrap" id="work" aria-labelledby="work-title">
+        <div class="section-head">
+          <h2 id="work-title">Selected work</h2>
+          <p>
+            Six builds across games, campus software, and compression research. Every link goes to
+            something running. <a href="work.html">All projects</a>
+          </p>
         </div>
 
-        <div class="summary-grid">
-          <article data-reveal>
-            <h3>What I build</h3>
-            <p>
-              My work sits between interface design, implementation, and experimentation. I am most
-              interested in digital products that feel usable immediately but still carry some point
-              of view in the visuals and interaction design.
-            </p>
-          </article>
-          <article data-reveal>
-            <h3>How I work</h3>
-            <p>
-              I like translating concepts into something people can actually open, test, and react
-              to. That means simple stacks, visible iterations, and enough attention to craft that a
-              project feels finished instead of merely functional.
-            </p>
-          </article>
-          <article data-reveal>
-            <h3>Why this homepage exists</h3>
-            <p>
-              Rather than separating portfolio, resume, and CV into disconnected documents, this
-              homepage combines project evidence, technical context, and a concise professional
-              profile in one place.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="content-section" id="work">
-        <div class="section-heading" data-reveal>
-          <p class="section-label">Selected Work</p>
-          <h2>Projects that show range and execution</h2>
-        </div>
-
-        <article class="project-row project-row-feature" data-reveal>
-          <div class="project-image-wrap">
-            <img
-              src="zotfood-shot.jpg"
-              alt="Screenshot of the ZotFood homepage"
-              width="960"
-              height="600"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-          <div class="project-copy">
-            <p class="project-kicker">AI product build</p>
-            <h3>ZotFood</h3>
-            <p>
-              An AI-assisted culinary product focused on pantry tracking and recipe generation. The
-              interface is designed to feel useful first, with AI acting as an assistant rather than
-              the entire product story.
-            </p>
-            <ul>
-              <li>Shows product framing, interface organization, and applied AI workflows.</li>
-              <li>Demonstrates a more practical tone than a novelty-first AI demo.</li>
-              <li>Useful as evidence of shipping interactive web work with a clear user task.</li>
-            </ul>
-            <div class="link-row">
-              <a href="https://zotfood.vercel.app" target="_blank" rel="noopener">Live site</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-row" data-reveal>
-          <div class="project-image-wrap">
-            <img
-              src="spotthechibi-shot.png"
-              alt="Screenshot of Spot the Chibi card game"
-              width="960"
-              height="600"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-          <div class="project-copy">
-            <p class="project-kicker">Interactive Game & Mathematics</p>
-            <h3>Spot the Chibi!</h3>
-            <p>
-              A 57-card visual perception party game based on the finite projective plane PG(2, 7).
-              Every card has 8 chibi animal symbols, and every single pair of cards shares exactly
-              one matching animal. Includes real-time party play with Web Audio API Kahoot-style music
-              and turnkey A4 duplex printable cards.
-            </p>
-            <ul>
-              <li>Mathematically proven PG(2, 7) design with 1,596 verified card-pair intersections.</li>
-              <li>Live multiplayer web app with procedural electro-funk BGM, referee tools, and manual scoring.</li>
-              <li>Turnkey A4 double-sided printable PDF with 16mm safe margins and bleed protection.</li>
-            </ul>
-            <div class="link-row">
-              <a href="https://spotthechibi.vercel.app" target="_blank" rel="noopener">Live Game (Vercel)</a>
-              <a href="https://github.com/rchau8502/spot-the-chibi" target="_blank" rel="noopener">GitHub Repo</a>
-              <a href="https://rchau8502.github.io/spot-the-chibi/" target="_blank" rel="noopener">GitHub Pages</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-row" data-reveal>
-          <div class="project-image-wrap">
-            <img
-              src="anime-dojo-shot.png"
-              alt="Screenshot of the Anime Dojo interface"
-              width="1280"
-              height="800"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-          <div class="project-copy">
-            <p class="project-kicker">Data visualization</p>
-            <h3>Anime Dojo</h3>
-            <p>
-              A data exploration app that turns anime statistics into a more readable and engaging
-              experience. It functions as a proof point for Python-led interface work and visual
-              storytelling around data.
-            </p>
-            <ul>
-              <li>Shows comfort translating datasets into a clearer front-end presentation.</li>
-              <li>Balances utility and personality instead of defaulting to spreadsheet aesthetics.</li>
-              <li>Acts as portfolio evidence for lightweight product thinking with data.</li>
-            </ul>
-            <div class="link-row">
-              <a href="https://anime-dojo.streamlit.app" target="_blank" rel="noopener">Open app</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-row project-row-text" data-reveal>
-          <div class="project-copy">
-            <p class="project-kicker">Portfolio system</p>
-            <h3>This homepage</h3>
-            <p>
-              The portfolio itself is part of the work. It is a versioned, public-facing front door
-              that documents visual decisions, writing choices, and the effort to present technical
-              work with stronger structure.
-            </p>
-            <ul>
-              <li>Demonstrates editorial layout and personal branding without relying on templates.</li>
-              <li>Connects live projects, supporting pages, and public code history.</li>
-              <li>Now doubles as a portfolio, resume, and professional summary.</li>
-            </ul>
-            <div class="link-row">
-              <a href="https://github.com/rchau8502/HomePage" target="_blank" rel="noopener">
-                Site repository
-              </a>
-              <a href="skill.html">Skill map</a>
-              <a href="company.html">Company concept</a>
-            </div>
-          </div>
-        </article>
-      </section>
-
-      <section class="content-section" id="resume">
-        <div class="section-heading" data-reveal>
-          <p class="section-label">Resume Snapshot</p>
-          <h2>Condensed profile for fast review</h2>
-        </div>
-
-        <div class="resume-layout">
-          <article class="resume-summary" data-reveal>
-            <div class="resume-block">
-              <h3>Professional profile</h3>
-              <p>
-                Builder with strengths in front-end presentation, clear visual hierarchy, and
-                practical experimentation. Comfortable using lightweight web stacks, scripting, and
-                public iteration to move ideas from concept to working artifact.
+        <div class="projects">
+          <article class="project">
+            <figure>
+              <img
+                src="assets/voidlens.webp"
+                alt="VoidLens Chinese price-check screen with item search"
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="project-body">
+              <h3>
+                <a href="https://voidlens.vercel.app" target="_blank" rel="noopener">VoidLens</a>
+              </h3>
+              <p class="project-meta">
+                Chinese-first Warframe companion · Next.js 16, Python, Windows OCR
               </p>
-            </div>
-
-            <div class="resume-block">
-              <h3>Strength areas</h3>
-              <ul>
-                <li>Responsive HTML and CSS with strong visual structure.</li>
-                <li>Python-driven tooling and prototype workflows.</li>
-                <li>Product-oriented thinking for AI and data features.</li>
-                <li>Version-controlled portfolio and demo presentation.</li>
+              <p>
+                Warframe's market tools assume an English client. VoidLens starts from Chinese:
+                search 3,893 tradable items by Chinese or English name, price a relic's six reward
+                rolls against live sell orders, and decode riven stat order before pricing it. The
+                experimental Windows overlay reads the four reward cards off the screen with
+                Ctrl+Alt+R and shows the Chinese names and platinum values on top.
+              </p>
+              <ul class="facts">
+                <li>3,893 items</li>
+                <li>772 relics</li>
+                <li>Ctrl+Alt+R overlay</li>
               </ul>
-            </div>
-
-            <div class="resume-block">
-              <h3>Evidence sources</h3>
-              <ul>
-                <li>Live project demos linked above for direct review.</li>
-                <li>Public GitHub history showing iterative portfolio development.</li>
-                <li>Supporting pages that extend skills and design-system context.</li>
-              </ul>
-            </div>
-
-            <div class="resume-block">
-              <h3>Creative software</h3>
-              <p>Premiere Pro, After Effects, Photoshop, and motion-oriented visual experimentation.</p>
+              <div class="links">
+                <a href="https://voidlens.vercel.app" target="_blank" rel="noopener"
+                  >Live app <span class="arrow" aria-hidden="true">↗</span></a
+                >
+                <a href="https://github.com/rchau8502/voidlens" target="_blank" rel="noopener"
+                  >GitHub</a
+                >
+              </div>
             </div>
           </article>
 
-          <article class="timeline-block" data-reveal>
-            <h3>Recent timeline</h3>
-            <ol class="timeline-list">
+          <article class="project project--flip">
+            <figure>
+              <img
+                src="assets/anttrail.webp"
+                alt="AntTrail homepage for UC Irvine students"
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="project-body">
+              <h3>
+                <a href="https://anttrail-six.vercel.app" target="_blank" rel="noopener">AntTrail</a>
+              </h3>
+              <p class="project-meta">
+                Campus platform for UC Irvine · Next.js 16, TypeScript, Canvas API
+              </p>
+              <p>
+                One Next.js app for UC Irvine: a deterministic degree and prerequisite planner, a
+                zero-server Canvas client with grade projection and burnout guards, 349 STEM
+                retrieval cards, and 42 campus guides in eight languages. 278 routes, no account
+                required.
+              </p>
+              <ul class="facts">
+                <li>278 routes</li>
+                <li>349 drill cards</li>
+                <li>42 guides, 8 languages</li>
+              </ul>
+              <div class="links">
+                <a href="https://anttrail-six.vercel.app" target="_blank" rel="noopener"
+                  >Live app <span class="arrow" aria-hidden="true">↗</span></a
+                >
+                <a href="https://github.com/rchau8502/AntTrail" target="_blank" rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <figure>
+              <img
+                src="assets/timeflow.webp"
+                alt="TimeFlowCodec project page with codec benchmarks"
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="project-body">
+              <h3>
+                <a href="https://rchau8502.github.io/TimeFlowCodec/" target="_blank" rel="noopener"
+                  >TimeFlowCodec</a
+                >
+              </h3>
+              <p class="project-meta">
+                Screen-content codec and telemetry compression · C99, WebAssembly, Zenodo DOI
+              </p>
+              <p>
+                Most codecs treat screen content like a photograph and pay for it in ringing around
+                text. TimeFlow fits a linear function per pixel over time instead: 4:4:4 RGB, no
+                spatial transform, and decode above 970 FPS on an M4. The same idea applied to
+                sensor telemetry compresses 22.39× where zstd manages 1.10×.
+              </p>
+              <ul class="facts">
+                <li>22.39× telemetry</li>
+                <li>0 spatial ringing</li>
+                <li>&gt;970 FPS decode</li>
+              </ul>
+              <div class="links">
+                <a
+                  href="https://doi.org/10.5281/zenodo.23377926"
+                  target="_blank"
+                  rel="noopener"
+                  >Read the paper <span class="arrow" aria-hidden="true">↗</span></a
+                >
+                <a href="https://rchau8502.github.io/TimeFlowCodec/" target="_blank" rel="noopener"
+                  >WASM player</a
+                >
+                <a
+                  href="https://github.com/rchau8502/TimeFlowCodec"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project project--flip">
+            <figure>
+              <img
+                src="assets/chibi.webp"
+                alt="Spot the Chibi party game home screen"
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="project-body">
+              <h3>
+                <a href="https://spotthechibi.vercel.app" target="_blank" rel="noopener"
+                  >Spot the Chibi!</a
+                >
+              </h3>
+              <p class="project-meta">
+                Card game built on PG(2,7) · JavaScript, Capacitor, Web Audio
+              </p>
+              <p>
+                A 57-card spot-it game where every pair shares exactly one symbol — the finite
+                projective plane PG(2,7), verified across all 1,596 pairs. Seven symbol themes, six
+                modes, a PWA, an iOS build, and print-ready A4 duplex PDFs.
+              </p>
+              <ul class="facts">
+                <li>57 cards</li>
+                <li>1,596 verified pairs</li>
+                <li>PWA + iOS</li>
+              </ul>
+              <div class="links">
+                <a href="https://spotthechibi.vercel.app" target="_blank" rel="noopener"
+                  >Play <span class="arrow" aria-hidden="true">↗</span></a
+                >
+                <a
+                  href="https://github.com/rchau8502/spot-the-chibi"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <figure>
+              <img
+                src="assets/bridge.webp"
+                alt="All-In Bridge character selection screen"
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="project-body">
+              <h3>
+                <a
+                  href="https://rchau8502.github.io/all-in-bridge/"
+                  target="_blank"
+                  rel="noopener"
+                  >All-In Bridge</a
+                >
+              </h3>
+              <p class="project-meta">Bilingual bridge bootcamp · React, Vite, Web Audio</p>
+              <p>
+                Contract bridge is hard to learn from a book. All-In Bridge teaches it as a
+                35-lesson bootcamp with four coaches, card slams, and synthesized music — written
+                bilingually from scratch rather than machine-translated. Open-book hands, claimable
+                tricks, no account.
+              </p>
+              <ul class="facts">
+                <li>35 lessons</li>
+                <li>English + 中文</li>
+                <li>Web Audio</li>
+              </ul>
+              <div class="links">
+                <a href="https://rchau8502.github.io/all-in-bridge/" target="_blank" rel="noopener"
+                  >Play <span class="arrow" aria-hidden="true">↗</span></a
+                >
+                <a
+                  href="https://github.com/rchau8502/all-in-bridge"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project project--flip">
+            <figure>
+              <img
+                src="assets/zotfood.webp"
+                alt="ZotFood college cooking app landing page"
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="project-body">
+              <h3>
+                <a href="https://zotfood.vercel.app" target="_blank" rel="noopener">ZotFood</a>
+              </h3>
+              <p class="project-meta">Dorm cooking and macros · iOS, OCR, HealthKit</p>
+              <p>
+                Dorm cooking with macros: scan ingredients, keep a shelf-life-aware pantry, and get
+                meals that fit a $2.50 budget. An iOS app plus a web portal, built around OCR and
+                HealthKit rather than a chat box.
+              </p>
+              <ul class="facts">
+                <li>iOS + web</li>
+                <li>$2.50 meals</li>
+                <li>OCR + HealthKit</li>
+              </ul>
+              <div class="links">
+                <a href="https://zotfood.vercel.app" target="_blank" rel="noopener"
+                  >Visit ZotFood <span class="arrow" aria-hidden="true">↗</span></a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section wrap" aria-labelledby="more-title">
+        <div class="section-head">
+          <h2 id="more-title">Also built</h2>
+          <p>
+            Smaller projects, mostly built because the tool I wanted did not exist. The
+            <a href="work.html">full archive</a> has everything else.
+          </p>
+        </div>
+        <ul class="more">
+          <li>
+            <a href="https://rchau8502.github.io/Re/" target="_blank" rel="noopener">
+              <strong>Re:Story</strong>
+              <span>Local-first story writing with world memory and alternate branches.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://anime-dojo-mu.vercel.app" target="_blank" rel="noopener">
+              <strong>ArtQuest</strong>
+              <span>An iPad drawing atelier: PencilKit layers, time-lapse replay, AI critique.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/rchau8502/lazy-assistant" target="_blank" rel="noopener">
+              <strong lang="zh-Hans">小助 · 懒人包</strong>
+              <span>A download-and-run AI assistant with chat, notes, and long-term memory.</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://github.com/rchau8502/chatbot-starter"
+              target="_blank"
+              rel="noopener"
+            >
+              <strong>Chatbot Starter</strong>
+              <span>FastAPI template with streaming, context compression, and SQLite sessions.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section wrap" id="about" aria-labelledby="about-title">
+        <div class="split">
+          <div>
+            <h2 id="about-title">The unglamorous middle</h2>
+          </div>
+          <div class="prose">
+            <p class="lead">
+              A demo is the easy part. The work I care about is the data model, the empty state, the
+              second load, the OCR language pack that isn't installed on a fresh machine.
+            </p>
+            <p>
+              I work mostly in TypeScript and Python, with Swift and C99 when the problem needs
+              them. I like interfaces that explain themselves, data that stays read-only unless the
+              user asks otherwise, and benchmarks that anyone can rerun.
+            </p>
+            <p>
+              Most of what I build starts with a community I'm part of — Warframe traders, UCI
+              students, bridge beginners, writers who think in branches. This site is the index. The
+              project pages are the receipts.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section wrap" id="resume" aria-labelledby="resume-title">
+        <div class="section-head">
+          <h2 id="resume-title">Résumé snapshot</h2>
+          <p>
+            A condensed view for fast review. The full tool list lives on the
+            <a href="skill.html">skills page</a>.
+          </p>
+        </div>
+
+        <div class="resume">
+          <div>
+            <h3>What I bring</h3>
+            <ul>
+              <li>Ship full products: interface, API, data model, and deploy.</li>
               <li>
-                <span>2026</span>
-                <div>
-                  <strong>Homepage rebuilt as a professional portfolio</strong>
-                  <p>Reframed the site so it can function as a portfolio, resume, and CV in one view.</p>
-                </div>
+                Front-end systems in plain HTML and CSS or React and Next.js, with accessibility and
+                print styles.
+              </li>
+              <li>Integrations: market APIs, Canvas LMS, OCR, SQLite, server-sent events.</li>
+              <li>Research that runs: codec benchmarks, WASM demos, reproducible papers.</li>
+              <li>Bilingual product copy in English and Chinese.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Milestones</h3>
+            <ol class="milestones">
+              <li>
+                <strong>VoidLens Windows overlay</strong>
+                <span>A single-file OCR overlay that prices four relic rewards in place.</span>
               </li>
               <li>
-                <span>2025</span>
-                <div>
-                  <strong>Linked live AI and data projects</strong>
-                  <p>Expanded the site with public project proof including ZotFood and Anime Dojo.</p>
-                </div>
+                <strong>AntTrail</strong>
+                <span>Degree audit, Canvas client, 349 drill cards, and 42 guides in one app.</span>
               </li>
               <li>
-                <span>2024</span>
-                <div>
-                  <strong>Shifted toward building in public</strong>
-                  <p>Started using GitHub and public-facing demos as an active portfolio trail.</p>
-                </div>
+                <strong>TimeFlowCodec</strong>
+                <span>22.39× telemetry compression, a Zenodo DOI, and a browser player.</span>
+              </li>
+              <li>
+                <strong>Spot the Chibi</strong>
+                <span>A PG(2,7) deck verified across all 1,596 pairs, shipped as PWA and iOS.</span>
               </li>
             </ol>
-          </article>
-        </div>
-      </section>
-
-      <section class="content-section" id="skills">
-        <div class="section-heading" data-reveal>
-          <p class="section-label">Skills</p>
-          <h2>Core tools and current learning path</h2>
-        </div>
-
-        <div class="skills-layout">
-          <article data-reveal>
-            <h3>Daily drivers</h3>
-            <ul>
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>Python</li>
-              <li>Java</li>
-              <li>C++</li>
-              <li>PowerShell</li>
-              <li>Design tools</li>
-            </ul>
-          </article>
-          <article data-reveal>
-            <h3>Learning now</h3>
-            <ul>
-              <li>JavaScript</li>
-              <li>TypeScript</li>
-              <li>Rust</li>
-              <li>Kotlin</li>
-              <li>Motion and 2D animation</li>
-            </ul>
-          </article>
-          <article data-reveal>
-            <h3>On deck</h3>
-            <ul>
-              <li>Elixir</li>
-              <li>C#</li>
-              <li>Go</li>
-              <li>Clojure</li>
-              <li>Additional R&amp;D projects</li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section class="content-section contact-section" id="contact">
-        <div class="section-heading" data-reveal>
-          <p class="section-label">Contact</p>
-          <h2>Open for review, collaboration, and conversation</h2>
-        </div>
-
-        <div class="contact-layout">
-          <article data-reveal>
-            <p>
-              GitHub is the strongest path for reviewing current work. Supporting pages on this site
-              add more context about tools, layout thinking, and project direction.
-            </p>
-          </article>
-          <div class="contact-links" data-reveal>
-            <a href="https://github.com/rchau8502" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://www.instagram.com/rchau8502/" target="_blank" rel="noopener">Instagram</a>
-            <a href="skill.html">Skill map</a>
-            <a href="company.html">Company concept</a>
-            <span>Discord: RichC02</span>
           </div>
+        </div>
+      </section>
+
+      <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Let's build something that ships.</h2>
+        <p>
+          I'm open to internships, freelance product work, and collaborations where the interface and
+          the data both matter. Email is the fastest way to reach me.
+        </p>
+        <div class="contact-actions">
+          <a class="button" href="mailto:rich.chao288@gmail.com">rich.chao288@gmail.com</a>
+          <a
+            class="quiet-link"
+            href="https://github.com/rchau8502"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+          <a
+            class="quiet-link"
+            href="https://www.instagram.com/rchau8502/"
+            target="_blank"
+            rel="noopener"
+            >Instagram</a
+          >
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <p>
-        Rich Chau &middot; Professional portfolio, resume, and CV homepage &middot;
-        <a href="#top">Back to top</a>
-      </p>
+    <footer class="site-footer wrap">
+      <span>Rich Chau · California</span>
+      <span>
+        Plain HTML and CSS.
+        <a href="https://github.com/rchau8502/HomePage" target="_blank" rel="noopener"
+          >Source on GitHub</a
+        >.
+      </span>
+      <a href="#top">Back to top</a>
     </footer>
-
-    <script>
-      (() => {
-        const revealItems = document.querySelectorAll("[data-reveal]");
-        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-        if (reduceMotion || !("IntersectionObserver" in window)) {
-          revealItems.forEach((item) => item.classList.add("is-visible"));
-          return;
-        }
-
-        const revealObserver = new IntersectionObserver(
-          (entries, observer) => {
-            entries.forEach((entry) => {
-              if (!entry.isIntersecting) return;
-              entry.target.classList.add("is-visible");
-              observer.unobserve(entry.target);
-            });
-          },
-          { threshold: 0.16, rootMargin: "0px 0px -8% 0px" }
-        );
-
-        revealItems.forEach((item) => revealObserver.observe(item));
-      })();
-    </script>
   </body>
 </html>
