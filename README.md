@@ -26,7 +26,7 @@ A hand-written portfolio, résumé, and project archive. No framework, no build 
 | [All-In Bridge](https://github.com/rchau8502/all-in-bridge) | 35-lesson bilingual contract bridge bootcamp | [Play](https://rchau8502.github.io/all-in-bridge/) |
 | [ZotFood](https://zotfood.vercel.app) | Dorm cooking and macros: iOS app, OCR, HealthKit, $2.50 meals | [zotfood.vercel.app](https://zotfood.vercel.app) |
 | [ArtQuest](https://anime-dojo-mu.vercel.app) | iPad drawing atelier: PencilKit layers, time-lapse replay, AI critique | [anime-dojo-mu.vercel.app](https://anime-dojo-mu.vercel.app) |
-| [Re:Story](https://github.com/rchau8502/Re) | Local-first story writing with world memory and branches | [Re:Story](https://rchau8502.github.io/Re/) |
+| [Re:Story](https://github.com/rchau8502/re-story) | Local-first story writing with world memory and branches | [Re:Story](https://rchau8502.github.io/re-story/) |
 
 ## Stack
 
